@@ -1,0 +1,13 @@
+{
+  "name": "sqas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SQAS - Student QR Attendance System",
+  "scripts": {
+    "start": "node start-sqas.js",
+    "start:single": "SERVE_FRONTEND=true node backend/src/server.js",
+    "dev": "node start-sqas.js",
+    "seed:demo": "node backend/src/config/seedDemo.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
